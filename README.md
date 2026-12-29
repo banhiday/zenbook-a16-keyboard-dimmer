@@ -20,8 +20,6 @@ Installing or changing a value selects step 1. After that you can cycle
 through all four steps as usual. The service reapplies the dim setting after
 boot and wake when step 1 is selected.
 
-[Magyar útmutató](README.hu.md)
-
 ## Before you install
 
 **Experimental, specific to the UX3607OA.** This is an independent project.
